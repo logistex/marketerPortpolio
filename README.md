@@ -6,6 +6,12 @@
 
 게시된 페이지: <https://logistex.github.io/marketerPortfolio/>
 
+## 보존 상태
+
+이 저장소는 2026-07-01 상태를 그대로 보존함. 이력서 링크 404, 소셜 링크 자리표시자, Open Graph 부재는 의도적으로 고치지 않았음. 개선판과의 비교가 강의 자료이기 때문임.
+
+개선판은 [marketerPortfolio-class](https://github.com/logistex/marketerPortfolio-class) 저장소임.
+
 ## 폴더 구성
 
 | 경로 | 내용 |
